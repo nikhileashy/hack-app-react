@@ -1,12 +1,16 @@
 ﻿import { useState } from 'react'
 import './App.css'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import ViewTeam from './components/ViewTeam'
 
 function App() {
   return (
     <>
-      <div className="container mt-5">
-        <h1 className="text-center">Clean Vite Template</h1>
-      </div>
+      <BrowserRouter>
+        <Routes>
+          <Route path="view" element={<ViewTeam />} />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }
